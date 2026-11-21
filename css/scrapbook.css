@@ -285,10 +285,6 @@ body.scrapbook-theme::before {
   line-height: 1.55;
 }
 
-.scrapbook-theme .sidebar-incoming {
-  margin-top: 14px;
-}
-
 .scrapbook-theme .sidebar-role strong {
   color: var(--text-strong);
   font-size: 0.93rem;
@@ -1051,10 +1047,6 @@ body.scrapbook-theme::before {
   .scrapbook-theme .profile-sidebar .profile-name {
     margin: 0 0 6px;
     font-size: 1.3rem;
-  }
-
-  .scrapbook-theme .sidebar-incoming {
-    margin-top: 6px;
   }
 
   .scrapbook-theme .profile-links {
