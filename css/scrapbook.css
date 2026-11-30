@@ -437,11 +437,9 @@ body.scrapbook-theme::before {
 }
 
 .scrapbook-theme .about-title-status {
-  color: #8c7771;
+  color: var(--link);
   font-size: 0.78rem;
   font-weight: 500;
-  text-decoration-color: #b66d61;
-  text-decoration-thickness: 1.3px;
 }
 
 .scrapbook-theme .about-shell {
