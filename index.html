@@ -3,10 +3,10 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Guanyu Zhu</title>
+    <title>Guanyu Zhu · 朱冠宇 | Robot Learning</title>
     <meta
       name="description"
-      content="Guanyu Zhu's personal website. Undergraduate at South China Agricultural University and incoming master's student at Fudan University."
+      content="Guanyu Zhu studies robot memory and in-context learning at MUKA Robotics. Undergraduate at SCAU and incoming 2027 master’s student at Fudan University."
     />
     <meta name="author" content="Guanyu Zhu" />
     <meta property="og:type" content="website" />
@@ -16,20 +16,29 @@
     <meta property="og:url" content="https://alanyu04.github.io/" />
     <meta
       property="og:description"
-      content="Undergraduate at South China Agricultural University and incoming master's student at Fudan University."
+      content="Guanyu Zhu studies robot memory and in-context learning at MUKA Robotics. Undergraduate at SCAU and incoming 2027 master’s student at Fudan University."
     />
     <meta name="twitter:card" content="summary" />
     <meta name="twitter:title" content="Guanyu Zhu" />
     <meta
       name="twitter:description"
-      content="Undergraduate at South China Agricultural University and incoming master's student at Fudan University."
+      content="Guanyu Zhu studies robot memory and in-context learning at MUKA Robotics. Undergraduate at SCAU and incoming 2027 master’s student at Fudan University."
     />
     <script type="application/ld+json">
       {
         "@context": "https://schema.org",
-        "@type": "WebSite",
+        "@type": "ProfilePage",
         "name": "Guanyu Zhu",
-        "url": "https://alanyu04.github.io/"
+        "url": "https://alanyu04.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Guanyu Zhu",
+          "alternateName": "朱冠宇",
+          "sameAs": [
+            "https://github.com/AlanYu04",
+            "https://orcid.org/0009-0008-3403-0124"
+          ]
+        }
       }
     </script>
     <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -39,7 +48,7 @@
       rel="stylesheet"
     />
     <link rel="stylesheet" href="css/main.css" />
-    <link rel="stylesheet" href="css/scrapbook.css?v=20261119-polished" />
+    <link rel="stylesheet" href="css/scrapbook.css?v=20261216-robot-learning" />
   </head>
   <body class="scrapbook-theme">
     <header class="site-header">
@@ -58,9 +67,9 @@
           data-scrapbook-aria-key="navLabel"
         >
           <a href="#about" class="active" data-scrapbook-key="tabAbout">About</a>
-          <a href="#news" data-scrapbook-key="tabNews">News</a>
-          <a href="#publications" data-scrapbook-key="tabPapers">Publications</a>
           <a href="#experience" data-scrapbook-key="tabExperience">Experience</a>
+          <a href="#publications" data-scrapbook-key="tabPapers">Research</a>
+          <a href="#news" data-scrapbook-key="tabNews">News</a>
           <a href="#awards" data-scrapbook-key="tabAwards">Awards</a>
         </nav>
         <div class="header-actions">
@@ -117,7 +126,10 @@
                 onerror="this.style.display='none'"
               />
               <div class="profile-identity">
-                <h1 class="profile-name">Guanyu Zhu</h1>
+                <h1 class="profile-name">Guanyu Zhu <span lang="zh-CN">朱冠宇</span></h1>
+                <p class="sidebar-role" data-scrapbook-key="currentRole">
+                  <strong>MUKA Robotics</strong><span>Robot Learning Intern</span>
+                </p>
                 <p class="sidebar-role" data-scrapbook-key="identity">
                   <strong>SCAU</strong><span>Undergraduate</span>
                 </p>
@@ -158,17 +170,7 @@
                   rel="noreferrer"
                 >
                   <span class="profile-link-icon" aria-hidden="true">↗</span>
-                  <span data-scrapbook-key="cvLabel">CV</span>
-                </a>
-              </li>
-              <li>
-                <a
-                  href="https://scholar.google.com/citations?user=tQETugYAAAAJ"
-                  target="_blank"
-                  rel="noreferrer"
-                >
-                  <span class="profile-link-icon scholar-icon" aria-hidden="true">g</span>
-                  Google Scholar
+                  <span data-scrapbook-key="cvLabel">CV · Chinese PDF</span>
                 </a>
               </li>
               <li class="github-link">
@@ -205,7 +207,7 @@
               <div class="about-heading">
                 <h2 class="section-title" data-scrapbook-key="aboutTitle">About</h2>
                 <span class="about-title-status" data-scrapbook-key="aboutStatus"
-                  >Exploring embodied agents</span
+                  >Robot memory &amp; in-context learning</span
                 >
               </div>
               <div class="about-shell">
@@ -229,35 +231,270 @@
                   />
                 </div>
                 <div class="about-copy">
-                  <p data-scrapbook-key="aboutIntro">
-                    I am an undergraduate in Electronic Science and Technology at
-                    South China Agricultural University and an incoming master's
-                    student at <strong>Fudan University</strong> (2027).
-                  </p>
-                  <p data-scrapbook-key="aboutResearch">
-                    Previously, I worked as a
-                    <strong>research assistant at City University of Hong Kong</strong>
-                    on <strong>SemBid, PhysicsMind, and Latent Reward Steering</strong>,
-                    exploring language representations for auto-bidding, physical
-                    reasoning across real and simulated environments, and
-                    hidden-state steering during LLM reasoning. I later worked as a
-                    research assistant at
-                    <strong>HCP Lab, Sun Yat-sen University</strong>, exploring
-                    embodied intelligence, tactile perception, and world models. I
-                    am currently working on pre-training at
-                    <strong>Beijing Moke Robotics</strong>.
-                  </p>
-                  <p class="about-aside" data-scrapbook-key="aboutAside">
-                    Outside of research, I keep up with
-                    <strong>The Legend of Hei</strong>—Friday noon is sacred break
-                    time.<span class="leisure-stickers" aria-hidden="true"
-                      ><img src="assets/sticker-wave.gif" alt="" /><img
-                        src="assets/sticker-flowers.gif"
-                        alt=""
-                    /></span>
-                  </p>
+                  <p data-scrapbook-key="aboutIntro">I work on pre-training and post-training robot models at <strong>MUKA Robotics</strong>. My research asks <strong>what a robot should remember from a human demonstration and when that memory should change its next action.</strong></p>
+                  <p data-scrapbook-key="aboutResearch">I study Electronic Science and Technology at South China Agricultural University and will start my master’s at <strong>Fudan University</strong> in 2027. Previously, I studied tactile perception at Sun Yat-sen University and sequential decision-making and language model reasoning at City University of Hong Kong.</p>
+                  <div class="work-links">
+                    <a href="#tower">TOWER <span aria-hidden="true">↘</span></a>
+                    <a href="#physicsmind">PhysicsMind <span aria-hidden="true">↘</span></a>
+                    <a href="#sembid">SemBid <span aria-hidden="true">↘</span></a>
+                  </div>
+                  <p class="about-aside" data-scrapbook-key="aboutAside">I save Friday lunch breaks for <strong>The Legend of Hei</strong>.<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span></p>
                 </div>
               </div>
+            </section>
+
+            <section id="experience" class="section">
+              <img
+                class="section-sticker project-sticker"
+                src="assets/sticker-tired.gif"
+                alt="Deer character working hard"
+                data-scrapbook-alt-key="projectStickerAlt"
+              />
+              <h2 class="section-title" data-scrapbook-key="experienceTitle">
+                Experience
+              </h2>
+              <ul class="project-list timeline">
+                <li class="project-item">
+                  <span class="timeline-time" data-scrapbook-key="exp1time"
+                    >Aug. 2026 – Present</span
+                  >
+                  <div class="project-head">
+                    <p class="entry-title" data-scrapbook-key="exp1title">MUKA Robotics</p>
+                    <p class="entry-sub" data-scrapbook-key="exp1sub">Robot Learning Intern. I design memory mechanisms and in-context learning experiments for robot policies. I swap or remove demonstrations to test how they influence actions. I also prepare post-training data and compare action representations and normalization methods.</p>
+                  </div>
+                </li>
+                <li class="project-item">
+                  <span class="timeline-time" data-scrapbook-key="exp2time"
+                    >May 2026 – Aug. 2026</span
+                  >
+                  <div class="project-head">
+                    <p class="entry-title" data-scrapbook-key="exp2title">
+                      HCP Lab, Sun Yat-sen University
+                    </p>
+                    <p class="entry-sub" data-scrapbook-key="exp2sub">Research Intern. I collected tactile data and explored how predicting future tactile features could help a robot represent contact.</p>
+                  </div>
+                </li>
+                <li class="project-item">
+                  <span class="timeline-time" data-scrapbook-key="exp3time"
+                    >Nov. 2025 – May 2026</span
+                  >
+                  <div class="project-head">
+                    <p class="entry-title" data-scrapbook-key="exp3title">
+                      City University of Hong Kong
+                    </p>
+                    <p class="entry-sub" data-scrapbook-key="exp3sub">
+                      Research Assistant (RA) · Mentors:
+                      <a
+                        href="https://scholar.google.com/citations?user=VL0tW7YAAAAJ"
+                        target="_blank"
+                        rel="noreferrer"
+                        >Dr. Youhua Li</a
+                      >,
+                      <a
+                        href="https://scholar.google.com/citations?view_op=list_works&amp;user=c4_TincAAAAJ&amp;sortby=pubdate"
+                        target="_blank"
+                        rel="noreferrer"
+                        >Yongxin Ni</a
+                      >
+                    </p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <section id="publications" class="section">
+              <h2 class="section-title" data-scrapbook-key="publicationsTitle">Publications &amp; Open Source</h2>
+              <p class="pub-caption" data-scrapbook-key="pubCaption">
+                (* equal contribution · † corresponding author)
+              </p>
+
+              <article id="tower" class="publication">
+                <img
+                  src="assets/tower-overview.jpg"
+                  class="publogo"
+                  alt="TOWER benchmark overview"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title">
+                    TOWER: A Physically Grounded Benchmark for Contact-Rich,
+                    Long-Horizon Bimanual Manipulation
+                  </p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🧱</span>
+                    <span data-scrapbook-key="towerVenue"
+                      >Open-source benchmark · Bimanual manipulation</span
+                    >
+                  </div>
+                  <div class="pub-authors">
+                    Chak-Wing Mak*, Zewen Yang*, Xiaojie Zhang*,
+                    <strong class="author-highlight">Guanyu Zhu</strong>, Yuhan Rui,
+                    Yu-Kai Wang, Yinyu Wu, Chuyao Fu, Kuangzhi Ge, Shengjie Gao,
+                    Kevin Zhang, Xiaowei Chi, Yike Guo, Sirui Han†, Shanghang Zhang†
+                  </div>
+                  <p class="pub-desc" data-scrapbook-key="towerDescription">Six families of block-stacking tasks pair real and simulated evaluations. I contributed scene range checks and streaming file verification to the evaluation tools.</p>
+                  <div class="pub-links">
+                    <a href="https://tower-benchmark.com/" target="_blank" rel="noreferrer">Project</a>
+                    <a href="https://github.com/tower-benchmark/TOWER" target="_blank" rel="noreferrer">Code</a>
+                    <a href="https://huggingface.co/datasets/tower-benchmark/TOWER-SimData" target="_blank" rel="noreferrer">Dataset</a>
+                    <a href="https://github.com/tower-benchmark/TOWER/pull/14" target="_blank" rel="noreferrer">PR #14</a>
+                    <a href="https://github.com/tower-benchmark/TOWER/pull/15" target="_blank" rel="noreferrer">PR #15</a>
+                  </div>
+                </div>
+              </article>
+
+              <article id="physicsmind" class="publication">
+                <img
+                  src="images/physicsmind.png"
+                  class="publogo"
+                  alt="PhysicsMind teaser"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title">
+                    PhysicsMind: Sim and Real Mechanics Benchmarking for Physical
+                    Reasoning and Prediction in Foundational VLMs and World Models
+                  </p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎉</span>
+                    <span data-scrapbook-key="corlTagPoster"
+                      >Accepted at CoRL 2026 Workshop TAG · Poster</span
+                    >
+                  </div>
+                  <div class="pub-authors">
+                    Chak-Wing Mak*,
+                    <strong class="author-highlight">Guanyu Zhu*</strong>, Boyi
+                    Zhang*, Hongji Li, Xiaowei Chi, Kevin Zhang, Yichen Wu,
+                    Yangfan He, Chun-Kai Fan, Wentao Lu, Kuangzhi Ge, Xinyu Fang,
+                    Hongyang He, Kuan Lu, Tianxiang Xu, Li Zhang, Yongxin Ni,
+                    Youhua Li, Shanghang Zhang†
+                  </div>
+                  <p class="pub-desc" data-scrapbook-key="physicsSummary">I filmed and checked the lever experiments and evaluated whether generated object trajectories obeyed the laws of mechanics.</p>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2601.16007" target="_blank" rel="noreferrer">arXiv</a>
+                    <a href="https://physicsmind-web.github.io/" target="_blank" rel="noreferrer">Project</a>
+                    <a href="https://github.com/marcozzxx810/PhysicsMind" target="_blank" rel="noreferrer">Code</a>
+                    <a href="https://huggingface.co/datasets/PhysicsMindBench/PhysicsMind" target="_blank" rel="noreferrer">Dataset</a>
+                  </div>
+                </div>
+              </article>
+
+              <article id="sembid" class="publication">
+                <img
+                  src="images/sembid.png"
+                  class="publogo"
+                  alt="SemBid teaser"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title">
+                    On the Role of Language Representations in Auto-Bidding:
+                    Findings and Implications
+                  </p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎤</span>
+                    <span data-scrapbook-key="cikmOral"
+                      >Accepted at CIKM 2026 · Oral Presentation</span
+                    >
+                  </div>
+                  <div class="pub-authors">
+                    <strong class="author-highlight">Guanyu Zhu</strong>, Jining
+                    Luan, Hanwen Du, Xinyu Fang, Sibo Xu, Ersheng Ni, Hongji Li,
+                    Jincheng Fang, Ronghao Chen, Huacan Wang, Xuanqi Lan, Yongxin
+                    Ni, Yiqi Sun, Youhua Li†
+                  </div>
+                  <p class="pub-desc" data-scrapbook-key="semSummary">I combined language representations of goals, feedback and strategy with numerical trajectories. SemBid ranked first in 13 of 15 offline AuctionNet settings.</p>
+                  <div class="pub-links">
+                    <a href="https://doi.org/10.1145/3799682.3840985" target="_blank" rel="noreferrer">Paper</a>
+                    <a href="https://arxiv.org/abs/2605.05833" target="_blank" rel="noreferrer">arXiv</a>
+                    <a href="https://github.com/AlanYu04/SemBid-CIKM2026" target="_blank" rel="noreferrer">Code</a>
+                  </div>
+                </div>
+              </article>
+
+              <article id="lrs" class="publication">
+                <img
+                  src="images/latent-reward.png"
+                  class="publogo"
+                  alt="Latent Reward Steering teaser"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title">
+                    Latent Reward Steering: An Adaptive Inference-Time Framework
+                    that Implicitly Promotes Cognitive Behaviors in Reasoning LLMs
+                  </p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎉</span>
+                    <span data-scrapbook-key="emnlpAccepted"
+                      >Accepted at EMNLP 2026</span
+                    >
+                  </div>
+                  <div class="pub-authors">
+                    Jiakang Li*,
+                    <strong class="author-highlight">Guanyu Zhu*</strong>, Can
+                    Jin*, Chenxi Huang, Dexu Yu, Ronghao Chen, Yang Zhou, Hongwu
+                    Peng, Xuanqi Lan, Dimitris N. Metaxas†, Youhua Li†
+                  </div>
+                  <p class="pub-desc" data-scrapbook-key="lrsSummary">We use a learned reward and the model’s confidence to decide when to intervene during reasoning. I helped design the method and ran comparisons and ablations on six benchmarks.</p>
+                  <div class="pub-links">
+                    <a href="https://arxiv.org/abs/2606.00726" target="_blank" rel="noreferrer">arXiv</a>
+                    <a href="https://github.com/jiakanglee/Latent-Reward-Steering" target="_blank" rel="noreferrer">Code</a>
+                  </div>
+                </div>
+              </article>
+
+              <article id="clinsdt" class="publication">
+                <img
+                  src="images/clinsedt.png"
+                  class="publogo"
+                  alt="ClinSDT teaser"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title">
+                    ClinSDT: LLM-Encoded Clinical Semantic Guidance for Sepsis
+                    Treatment via Decision Transformer
+                  </p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎤</span>
+                    <span data-scrapbook-key="cikmOral"
+                      >Accepted at CIKM 2026 · Oral Presentation</span
+                    >
+                  </div>
+                  <div class="pub-authors">
+                    Yanyan Wu*,
+                    <strong class="author-highlight">Guanyu Zhu*</strong>,
+                    Changbin Zhao, Jin Zhang, Dexu Yu, Tianmin Sun, Jining Luan,
+                    Chunxiao Li, Hanwen Du, Youhua Li†
+                  </div>
+                  <div class="pub-links">
+                    <a href="https://doi.org/10.1145/3799682.3840809" target="_blank" rel="noreferrer">Paper</a>
+                    <a href="https://github.com/KAG778/ClinSDT" target="_blank" rel="noreferrer">Code</a>
+                  </div>
+                </div>
+              </article>
+
+              <article class="publication">
+                <img
+                  src="images/beyond-uniform-alignment.png"
+                  class="publogo"
+                  alt="Beyond Uniform Alignment teaser"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title">
+                    Beyond Uniform Alignment: Rethinking Representation Fusion
+                    in Personalized LLM-based Recommendation
+                  </p>
+                  <div class="pub-authors">
+                    Zichen Yuan*, Yichen Wu*,
+                    <strong class="author-highlight">Guanyu Zhu</strong>,
+                    Jiacheng Liu, Xinyu Fang, Lifan Sun, Hanwen Du, Xinyuan Song,
+                    Joemon M. Jose, Junchen Fu†, Youhua Li†, Yongxin Ni
+                  </div>
+                </div>
+              </article>
             </section>
 
             <section id="news" class="section news">
@@ -268,11 +505,12 @@
               </div>
               <ul class="news-list">
                 <li class="news-item">
+                  <time datetime="2026-11-25" class="news-date">2026.11.25</time>
+                  <p data-scrapbook-key="newsTowerCode">My changes to <a href="#tower">TOWER</a> are now merged. The evaluation tools check scene ranges before launch and verify large files in chunks.</p>
+                </li>
+                <li class="news-item">
                   <time datetime="2026-11-21" class="news-date">2026.11.21</time>
-                  <p data-scrapbook-key="newsTower">
-                    🚀 <strong>TOWER</strong>, a benchmark for bimanual manipulation
-                    across simulation and reality, is now online.
-                  </p>
+                  <p data-scrapbook-key="newsTower">The <strong>TOWER</strong> project page is live, featuring long-horizon bimanual manipulation in simulation and on real robots.</p>
                 </li>
                 <li class="news-item">
                   <time datetime="2026-11-02" class="news-date">2026.11.02</time>
@@ -368,300 +606,6 @@
               </ul>
             </section>
 
-            <section id="publications" class="section">
-              <h2 class="section-title" data-scrapbook-key="publicationsTitle">
-                Publications
-              </h2>
-              <p class="pub-caption" data-scrapbook-key="pubCaption">
-                (* equal contribution · † corresponding author)
-              </p>
-
-              <article class="publication">
-                <img
-                  src="assets/tower-overview.jpg"
-                  class="publogo"
-                  alt="TOWER benchmark overview"
-                  onerror="this.style.display='none'"
-                />
-                <div class="pub-content">
-                  <p class="pub-title">
-                    TOWER: Benchmarking Bimanual Manipulation across Simulation and
-                    Reality
-                  </p>
-                  <div class="pub-venue pub-accepted">
-                    <span aria-hidden="true">🧱</span>
-                    <span data-scrapbook-key="towerVenue"
-                      >Under review at ICLR 2027</span
-                    >
-                  </div>
-                  <div class="pub-authors">
-                    Chak-Wing Mak*, Zewen Yang*, Xiaojie Zhang*,
-                    <strong class="author-highlight">Guanyu Zhu</strong>, Yuhan Rui,
-                    Yu-Kai Wang, Zijie Nie, Kai Tang, Yinyu Wu, Chuyao Fu,
-                    Cheng-Ching Tseng, Kuangzhi Ge, Shengjie Gao, Kevin Zhang,
-                    Xiaowei Chi, Yike Guo, Sirui Han, Shanghang Zhang†
-                  </div>
-                  <p class="pub-desc" data-scrapbook-key="towerDescription">
-                    A Jenga-based benchmark for sustained bimanual contact and
-                    structural change with paired real and simulated evaluation.
-                  </p>
-                  <div class="pub-links">
-                    <a
-                      href="https://openreview.net/forum?id=V1bWbnDP2H"
-                      target="_blank"
-                      rel="noreferrer"
-                      >OpenReview</a
-                    >
-                    <a
-                      href="https://tower-benchmark.com/"
-                      target="_blank"
-                      rel="noreferrer"
-                      >Project</a
-                    >
-                    <a
-                      href="https://github.com/tower-benchmark/TOWER"
-                      target="_blank"
-                      rel="noreferrer"
-                      >Code</a
-                    >
-                  </div>
-                </div>
-              </article>
-
-              <article class="publication">
-                <img
-                  src="images/sembid.png"
-                  class="publogo"
-                  alt="SemBid teaser"
-                  onerror="this.style.display='none'"
-                />
-                <div class="pub-content">
-                  <p class="pub-title">
-                    On the Role of Language Representations in Auto-Bidding:
-                    Findings and Implications
-                  </p>
-                  <div class="pub-venue pub-accepted">
-                    <span aria-hidden="true">🎤</span>
-                    <span data-scrapbook-key="cikmOral"
-                      >Accepted at CIKM 2026 · Oral Presentation</span
-                    >
-                  </div>
-                  <div class="pub-authors">
-                    <strong class="author-highlight">Guanyu Zhu</strong>, Jining
-                    Luan, Hanwen Du, Xinyu Fang, Sibo Xu, Ersheng Ni, Hongji Li,
-                    Jincheng Fang, Ronghao Chen, Huacan Wang, Xuanqi Lan, Yongxin
-                    Ni, Yiqi Sun, Youhua Li†
-                  </div>
-                  <div class="pub-links">
-                    <a
-                      href="https://arxiv.org/abs/2605.05833"
-                      target="_blank"
-                      rel="noreferrer"
-                      >arXiv</a
-                    >
-                    <a
-                      href="https://github.com/AlanYu04/SemBid-KDD2026"
-                      target="_blank"
-                      rel="noreferrer"
-                      >Code</a
-                    >
-                  </div>
-                </div>
-              </article>
-
-              <article class="publication">
-                <img
-                  src="images/latent-reward.png"
-                  class="publogo"
-                  alt="Latent Reward Steering teaser"
-                  onerror="this.style.display='none'"
-                />
-                <div class="pub-content">
-                  <p class="pub-title">
-                    Latent Reward Steering: An Adaptive Inference-Time Framework
-                    that Implicitly Promotes Cognitive Behaviors in Reasoning LLMs
-                  </p>
-                  <div class="pub-venue pub-accepted">
-                    <span aria-hidden="true">🎉</span>
-                    <span data-scrapbook-key="emnlpAccepted"
-                      >Accepted at EMNLP 2026</span
-                    >
-                  </div>
-                  <div class="pub-authors">
-                    Jiakang Li*,
-                    <strong class="author-highlight">Guanyu Zhu*</strong>, Can
-                    Jin, Chenxi Huang, Dexu Yu, Ronghao Chen, Yang Zhou, Hongwu
-                    Peng, Xuanqi Lan, Dimitris N. Metaxas, Youhua Li†
-                  </div>
-                  <div class="pub-links">
-                    <a
-                      href="https://arxiv.org/abs/2606.00726"
-                      target="_blank"
-                      rel="noreferrer"
-                      >arXiv</a
-                    >
-                  </div>
-                </div>
-              </article>
-
-              <article class="publication">
-                <img
-                  src="images/physicsmind.png"
-                  class="publogo"
-                  alt="PhysicsMind teaser"
-                  onerror="this.style.display='none'"
-                />
-                <div class="pub-content">
-                  <p class="pub-title">
-                    PhysicsMind: Sim and Real Mechanics Benchmarking for Physical
-                    Reasoning and Prediction in Foundational VLMs and World Models
-                  </p>
-                  <div class="pub-venue pub-accepted">
-                    <span aria-hidden="true">🎉</span>
-                    <span data-scrapbook-key="corlTagPoster"
-                      >Accepted at CoRL 2026 Workshop TAG · Poster</span
-                    >
-                  </div>
-                  <div class="pub-authors">
-                    Chak-Wing Mak*,
-                    <strong class="author-highlight">Guanyu Zhu*</strong>, Boyi
-                    Zhang*, Hongji Li, Xiaowei Chi, Kevin Zhang, Yichen Wu,
-                    Yangfan He, Chun-Kai Fan, Wentao Lu, Kuangzhi Ge, Xinyu Fang,
-                    Hongyang He, Kuan Lu, Tianxiang Xu, Li Zhang, Yongxin Ni,
-                    Youhua Li, Shanghang Zhang†
-                  </div>
-                  <div class="pub-links">
-                    <a
-                      href="https://arxiv.org/abs/2601.16007"
-                      target="_blank"
-                      rel="noreferrer"
-                      >arXiv</a
-                    >
-                  </div>
-                </div>
-              </article>
-
-              <article class="publication">
-                <img
-                  src="images/clinsedt.png"
-                  class="publogo"
-                  alt="ClinSDT teaser"
-                  onerror="this.style.display='none'"
-                />
-                <div class="pub-content">
-                  <p class="pub-title">
-                    ClinSDT: LLM-Encoded Clinical Semantic Guidance for Sepsis
-                    Treatment via Decision Transformer
-                  </p>
-                  <div class="pub-venue pub-accepted">
-                    <span aria-hidden="true">🎤</span>
-                    <span data-scrapbook-key="cikmOral"
-                      >Accepted at CIKM 2026 · Oral Presentation</span
-                    >
-                  </div>
-                  <div class="pub-authors">
-                    Yanyan Wu*,
-                    <strong class="author-highlight">Guanyu Zhu*</strong>,
-                    Changbin Zhao, Jin Zhang, Dexu Yu, Tianmin Sun, Jining Luan,
-                    Chunxiao Li, Hanwen Du, Youhua Li†
-                  </div>
-                </div>
-              </article>
-
-              <article class="publication">
-                <img
-                  src="images/beyond-uniform-alignment.png"
-                  class="publogo"
-                  alt="Beyond Uniform Alignment teaser"
-                  onerror="this.style.display='none'"
-                />
-                <div class="pub-content">
-                  <p class="pub-title">
-                    Beyond Uniform Alignment: LLM-based Recommendation
-                  </p>
-                  <div class="pub-authors">
-                    Zichen Yuan*, Yichen Wu*,
-                    <strong class="author-highlight">Guanyu Zhu</strong>,
-                    Jiacheng Liu, Xinyu Fang, Lifan Sun, Hanwen Du, Xinyuan Song,
-                    Joemon M. Jose, Junchen Fu†, Youhua Li†, Yongxin Ni
-                  </div>
-                  <div class="pub-links">
-                    <a
-                      href="Publications/LLM-based%20Recommendation.pdf"
-                      target="_blank"
-                      rel="noreferrer"
-                      >PDF</a
-                    >
-                  </div>
-                </div>
-              </article>
-            </section>
-
-            <section id="experience" class="section">
-              <img
-                class="section-sticker project-sticker"
-                src="assets/sticker-tired.gif"
-                alt="Deer character working hard"
-                data-scrapbook-alt-key="projectStickerAlt"
-              />
-              <h2 class="section-title" data-scrapbook-key="experienceTitle">
-                Experience
-              </h2>
-              <ul class="project-list timeline">
-                <li class="project-item">
-                  <span class="timeline-time" data-scrapbook-key="exp1time"
-                    >Aug. 2026 – Present</span
-                  >
-                  <div class="project-head">
-                    <p class="entry-title" data-scrapbook-key="exp1title">
-                      Beijing Moke Robotics Co., Ltd.
-                    </p>
-                    <p class="entry-sub" data-scrapbook-key="exp1sub">
-                      Pre-training
-                    </p>
-                  </div>
-                </li>
-                <li class="project-item">
-                  <span class="timeline-time" data-scrapbook-key="exp2time"
-                    >May 2026 – Aug. 2026</span
-                  >
-                  <div class="project-head">
-                    <p class="entry-title" data-scrapbook-key="exp2title">
-                      HCP Lab, Sun Yat-sen University
-                    </p>
-                    <p class="entry-sub" data-scrapbook-key="exp2sub">
-                      Research Assistant · Embodied Intelligence, Tactile Perception, and World Models
-                    </p>
-                  </div>
-                </li>
-                <li class="project-item">
-                  <span class="timeline-time" data-scrapbook-key="exp3time"
-                    >Nov. 2025 – May 2026</span
-                  >
-                  <div class="project-head">
-                    <p class="entry-title" data-scrapbook-key="exp3title">
-                      City University of Hong Kong
-                    </p>
-                    <p class="entry-sub" data-scrapbook-key="exp3sub">
-                      Research Assistant (RA) · Mentors:
-                      <a
-                        href="https://scholar.google.com/citations?user=VL0tW7YAAAAJ"
-                        target="_blank"
-                        rel="noreferrer"
-                        >Dr. Youhua Li</a
-                      >,
-                      <a
-                        href="https://scholar.google.com/citations?view_op=list_works&amp;user=c4_TincAAAAJ&amp;sortby=pubdate"
-                        target="_blank"
-                        rel="noreferrer"
-                        >Yongxin Ni</a
-                      >
-                    </p>
-                  </div>
-                </li>
-              </ul>
-            </section>
-
             <section id="awards" class="section">
               <img
                 class="section-sticker award-sticker"
@@ -694,9 +638,7 @@
               </ul>
             </section>
 
-            <footer class="site-footer" data-scrapbook-key="footerNote">
-              © 2026 Guanyu Zhu · Last updated Dec. 5, 2026
-            </footer>
+            <footer class="site-footer" data-scrapbook-key="footerNote">© 2026 Guanyu Zhu · Updated Dec. 16, 2026</footer>
           </div>
         </div>
       </section>
@@ -706,28 +648,29 @@
       (function () {
         var scrapbookCopy = {
           zh: {
+            currentRole: '<strong>莫刻机器人</strong><span>具身模型训练实习生</span>',
+            physicsSummary: '负责杠杆平衡实验的实拍与质检，用轨迹检验生成视频中的物体运动是否符合力学规律。',
+            semSummary: '我将任务、历史反馈与策略的语义表征引入决策模型。SemBid 在 AuctionNet 的 15 组离线评测中有 13 组得分最高。',
+            lrsSummary: '结合隐奖励与置信度，选择何时调整推理模型的隐状态。我参与方法设计，负责 6 项基准的实验与消融。',
             navLabel: '主导航',
             menuToggle: '菜单',
             identity: '<strong>华南农业大学</strong><span>本科在读</span>',
             incoming: '<strong>复旦大学</strong><span>2027 级硕士（已获录取）</span>',
             emailLabel: '邮箱',
-            cvLabel: '简历',
+            cvLabel: '中文简历 · PDF',
             tabAbout: '关于',
             tabNews: '动态',
-            tabPapers: '论文',
+            tabPapers: '研究',
             tabExperience: '经历',
             tabAwards: '荣誉',
             aboutTitle: '关于',
-            aboutStatus: '关注具身智能与智能体',
-            aboutIntro:
-              '我目前是华南农业大学电子科学与技术专业本科生，并已获<strong>复旦大学计算与智能创新学院</strong> 2027 级硕士录取。',
-            aboutResearch:
-              '此前，我在<strong>香港城市大学担任研究助理（RA）</strong>，参与了 <strong>SemBid、PhysicsMind 与 Latent Reward Steering</strong> 等项目，研究涵盖自动出价中的语言表征、真仿环境下的物理推理评测以及大模型推理隐状态引导；随后在<strong>中山大学 HCP 实验室</strong>担任研究助理，探索具身智能、触觉感知与世界模型方向。目前在<strong>北京莫刻机器人技术有限公司</strong>从事预训练相关工作。',
-            aboutAside:
-              '科研之余一直在追更<strong>《罗小黑战记》</strong>，周五中午十二点是神圣不可侵犯的放空时间。<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span>',
+            aboutStatus: '机器人记忆与上下文学习',
+            aboutIntro: '我在<strong>莫刻机器人（MUKA Robotics）</strong>做具身模型的预训练与后训练。我想弄清楚，机器人看过一段人类示范后，<strong>哪些信息值得记住，又该在什么时候用来决定下一步动作？</strong>',
+            aboutResearch: '我在华南农业大学读电子科学与技术，已获<strong>复旦大学</strong>计算与智能创新学院 2027 级硕士录取。此前在中山大学 HCP 实验室研究触觉感知，也在香港城市大学做过序列决策与大模型推理研究。',
+            aboutAside: '科研之外，周五中午留给<strong>《罗小黑战记》</strong>。<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span>',
             newsTitle: '最新动态',
-            newsTower:
-              '🚀 <strong>TOWER</strong>：面向真实与仿真双臂操作的 benchmark 网站上线。',
+            newsTowerCode: '我提交的 <a href="#tower">TOWER</a> 代码已合并。评测工具现在会在启动前检查场景编号，并分块校验大文件。',
+            newsTower: '<strong>TOWER</strong> 项目主页上线，展示真实与仿真环境下的长时序双臂操作。',
             newsPhysicsMindAccepted:
               '🎉 <em>PhysicsMind</em> 被 CoRL 2026 Workshop TAG 接收为 Poster！',
             newsHeiUpdate:
@@ -741,21 +684,20 @@
             news4:
               '<strong><em>On the Role of Language Representations in Auto-Bidding: Findings and Implications</em> 发布于 arXiv。</strong>',
             news5: '<strong><em>PhysicsMind</em> 发布于 arXiv。</strong>',
-            publicationsTitle: '论文发表',
+            publicationsTitle: '论文与开源项目',
             pubCaption: '（* 同等贡献 · † 通讯作者）',
             cikmOral: '已被 CIKM 2026 接收 · Oral Presentation',
             emnlpAccepted: '已被 EMNLP 2026 接收',
             corlTagPoster: '已被 CoRL 2026 Workshop TAG 接收 · Poster',
-            towerVenue: '投稿 ICLR 2027 · Under Review',
-            towerDescription:
-              '面向持续接触与结构变化的 Jenga 双臂操作 benchmark，提供真实与仿真配对评测。',
+            towerVenue: '开源基准 · 双臂操作',
+            towerDescription: '团队围绕叠木搭建了 6 类双臂任务，配对评测真实与仿真环境。我为评测工具增加了场景范围检查，并改进了大文件校验。',
             experienceTitle: '科研与实习经历',
             exp1time: '2026.08 – 至今',
-            exp1title: '北京莫刻机器人技术有限公司',
-            exp1sub: '预训练',
+            exp1title: '莫刻机器人（MUKA Robotics）',
+            exp1sub: '具身模型训练实习生。设计跨片段记忆与上下文学习（ICL）方案，通过替换或移除示范，检验策略是否真正利用了示范。参与后训练数据构建及动作表示、归一化消融。',
             exp2time: '2026.05 – 2026.08',
             exp2title: '中山大学 HCP 实验室',
-            exp2sub: '研究助理 · 具身智能、触觉感知与世界模型',
+            exp2sub: '科研实习生。采集触觉数据，探索用未来触觉特征预测学习接触表征。',
             exp3time: '2025.11 – 2026.05',
             exp3title: '香港城市大学',
             exp3sub:
@@ -766,7 +708,7 @@
             award3: '全国大学生数学建模竞赛 · 省级二等奖',
             award4: '优秀学生干部（2025）',
             award5: '学风建设先进个人（2024、2025）',
-            footerNote: '© 2026 Guanyu Zhu · 最后更新于 2026 年 12 月 5 日',
+            footerNote: '© 2026 Guanyu Zhu · 最后更新于 2026 年 12 月 16 日',
             headerStickerAlt: '看手机的鹿野表情',
             avatarAlt: '朱冠宇',
             icecreamAlt: '吃冰淇淋的猫咪插画',
@@ -780,28 +722,29 @@
             languageLabel: '语言'
           },
           en: {
+            currentRole: '<strong>MUKA Robotics</strong><span>Robot Learning Intern</span>',
+            physicsSummary: 'I filmed and checked the lever experiments and evaluated whether generated object trajectories obeyed the laws of mechanics.',
+            semSummary: 'I combined language representations of goals, feedback and strategy with numerical trajectories. SemBid ranked first in 13 of 15 offline AuctionNet settings.',
+            lrsSummary: 'We use a learned reward and the model’s confidence to decide when to intervene during reasoning. I helped design the method and ran comparisons and ablations on six benchmarks.',
             navLabel: 'Main navigation',
             menuToggle: 'Menu',
             identity: '<strong>SCAU</strong><span>Undergraduate</span>',
             incoming: '<strong>Fudan University</strong><span>Incoming master\'s student · 2027</span>',
             emailLabel: 'Email',
-            cvLabel: 'CV',
+            cvLabel: 'CV · Chinese PDF',
             tabAbout: 'About',
             tabNews: 'News',
-            tabPapers: 'Publications',
+            tabPapers: 'Research',
             tabExperience: 'Experience',
             tabAwards: 'Awards',
             aboutTitle: 'About',
-            aboutStatus: 'Exploring embodied agents',
-            aboutIntro:
-              'I am an undergraduate in Electronic Science and Technology at South China Agricultural University and an incoming master\'s student at <strong>Fudan University</strong> (2027).',
-            aboutResearch:
-              'Previously, I worked as a <strong>research assistant at City University of Hong Kong</strong> on <strong>SemBid, PhysicsMind, and Latent Reward Steering</strong>, exploring language representations for auto-bidding, physical reasoning across real and simulated environments, and hidden-state steering during LLM reasoning. I later worked as a research assistant at <strong>HCP Lab, Sun Yat-sen University</strong>, exploring embodied intelligence, tactile perception, and world models. I am currently working on pre-training at <strong>Beijing Moke Robotics</strong>.',
-            aboutAside:
-              'Outside of research, I keep up with <strong>The Legend of Hei</strong>—Friday noon is sacred break time.<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span>',
+            aboutStatus: 'Robot memory & in-context learning',
+            aboutIntro: 'I work on pre-training and post-training robot models at <strong>MUKA Robotics</strong>. My research asks <strong>what a robot should remember from a human demonstration and when that memory should change its next action.</strong>',
+            aboutResearch: 'I study Electronic Science and Technology at South China Agricultural University and will start my master’s at <strong>Fudan University</strong> in 2027. Previously, I studied tactile perception at Sun Yat-sen University and sequential decision-making and language model reasoning at City University of Hong Kong.',
+            aboutAside: 'I save Friday lunch breaks for <strong>The Legend of Hei</strong>.<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span>',
             newsTitle: 'Latest News',
-            newsTower:
-              '🚀 <strong>TOWER</strong>, a benchmark for bimanual manipulation across simulation and reality, is now online.',
+            newsTowerCode: 'My changes to <a href="#tower">TOWER</a> are now merged. The evaluation tools check scene ranges before launch and verify large files in chunks.',
+            newsTower: 'The <strong>TOWER</strong> project page is live, featuring long-horizon bimanual manipulation in simulation and on real robots.',
             newsPhysicsMindAccepted:
               '🎉 <em>PhysicsMind</em> accepted at CoRL 2026 Workshop TAG as a Poster!',
             newsHeiUpdate:
@@ -816,21 +759,20 @@
             news4:
               '<strong><em>On the Role of Language Representations in Auto-Bidding: Findings and Implications</em> released on arXiv.</strong>',
             news5: '<strong><em>PhysicsMind</em> released on arXiv.</strong>',
-            publicationsTitle: 'Publications',
+            publicationsTitle: 'Publications & Open Source',
             pubCaption: '(* equal contribution · † corresponding author)',
             cikmOral: 'Accepted at CIKM 2026 · Oral Presentation',
             emnlpAccepted: 'Accepted at EMNLP 2026',
             corlTagPoster: 'Accepted at CoRL 2026 Workshop TAG · Poster',
-            towerVenue: 'Under review at ICLR 2027',
-            towerDescription:
-              'A Jenga-based benchmark for sustained bimanual contact and structural change with paired real and simulated evaluation.',
+            towerVenue: 'Open-source benchmark · Bimanual manipulation',
+            towerDescription: 'Six families of block-stacking tasks pair real and simulated evaluations. I contributed scene range checks and streaming file verification to the evaluation tools.',
             experienceTitle: 'Experience',
             exp1time: 'Aug. 2026 – Present',
-            exp1title: 'Beijing Moke Robotics Co., Ltd.',
-            exp1sub: 'Pre-training',
+            exp1title: 'MUKA Robotics',
+            exp1sub: 'Robot Learning Intern. I design memory mechanisms and in-context learning experiments for robot policies. I swap or remove demonstrations to test how they influence actions. I also prepare post-training data and compare action representations and normalization methods.',
             exp2time: 'May 2026 – Aug. 2026',
             exp2title: 'HCP Lab, Sun Yat-sen University',
-            exp2sub: 'Research Assistant · Embodied Intelligence, Tactile Perception, and World Models',
+            exp2sub: 'Research Intern. I collected tactile data and explored how predicting future tactile features could help a robot represent contact.',
             exp3time: 'Nov. 2025 – May 2026',
             exp3title: 'City University of Hong Kong',
             exp3sub:
@@ -844,7 +786,7 @@
             award4: 'Outstanding Student Leader (2025)',
             award5:
               'Advanced Individual in Academic Culture Development (2024, 2025)',
-            footerNote: '© 2026 Guanyu Zhu · Last updated Dec. 5, 2026',
+            footerNote: '© 2026 Guanyu Zhu · Updated Dec. 16, 2026',
             headerStickerAlt: 'Deer character looking at a phone',
             avatarAlt: 'Portrait of Guanyu Zhu',
             icecreamAlt: 'Illustration of a cat eating ice cream',
@@ -870,7 +812,7 @@
           var resolved = lang === 'zh' ? 'zh' : 'en';
           var pack = scrapbookCopy[resolved];
           document.documentElement.lang = resolved === 'zh' ? 'zh-CN' : 'en';
-          document.title = 'Guanyu Zhu';
+          document.title = resolved === 'zh' ? '朱冠宇 · Guanyu Zhu | 机器人学习' : 'Guanyu Zhu · 朱冠宇 | Robot Learning';
 
           document
             .querySelectorAll('[data-scrapbook-key]')
