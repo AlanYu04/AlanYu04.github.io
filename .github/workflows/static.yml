@@ -36,14 +36,13 @@ jobs:
       - name: Collect public site files
         shell: bash
         run: |
-          mkdir -p _site/{assets,css,images,Resume}
+          mkdir -p _site/{assets,css,images}
           cp index.html googleb394f97c48a606b1.html _site/
           cp css/{main,scrapbook}.css _site/css/
           cp assets/{avatar,anime-forest-bg-mirrored,tower-overview}.jpg _site/assets/
           cp assets/{icecream-cat,original-black-cat-mascot}.png _site/assets/
           cp assets/{celebrate-accepted,sticker-{flowers,math,phone,tired,wave}}.gif _site/assets/
           cp images/{beyond-uniform-alignment,clinsedt,latent-reward,physicsmind,sembid}.png _site/images/
-          cp Resume/Guanyu_Zhu_Embodied_Intelligence_Resume.pdf _site/Resume/
       - name: Upload artifact
         uses: actions/upload-pages-artifact@v3
         with:
