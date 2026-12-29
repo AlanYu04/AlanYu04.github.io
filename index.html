@@ -1,0 +1,748 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Alan | Robot Learning</title>
+    <meta
+      name="description"
+      content="Alan studies robot learning and world models, with a focus on how robots remember previous actions during long tasks."
+    />
+    <meta name="author" content="Alan" />
+    <meta property="og:type" content="website" />
+    <link rel="canonical" href="https://alanyu04.github.io/" />
+    <meta property="og:title" content="Alan" />
+    <meta property="og:site_name" content="Alan" />
+    <meta property="og:url" content="https://alanyu04.github.io/" />
+    <meta
+      property="og:description"
+      content="Alan studies robot learning and world models, with a focus on how robots remember previous actions during long tasks."
+    />
+    <meta name="twitter:card" content="summary" />
+    <meta name="twitter:title" content="Alan" />
+    <meta
+      name="twitter:description"
+      content="Alan studies robot learning and world models, with a focus on how robots remember previous actions during long tasks."
+    />
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "ProfilePage",
+        "name": "Alan",
+        "url": "https://alanyu04.github.io/",
+        "mainEntity": {
+          "@type": "Person",
+          "name": "Alan",
+          "sameAs": ["https://github.com/AlanYu04"]
+        }
+      }
+    </script>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Noto+Sans+SC:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="css/main.css" />
+    <link rel="stylesheet" href="css/scrapbook.css?v=20261229" />
+  </head>
+  <body class="scrapbook-theme">
+    <header class="site-header">
+      <img
+        class="header-sticker"
+        src="assets/sticker-phone.gif"
+        alt="Deer character looking at a phone"
+        data-scrapbook-alt-key="headerStickerAlt"
+      />
+      <div class="container header-inner">
+        <a class="site-name" href="#about">Alan</a>
+        <nav
+          class="top-nav"
+          id="top-nav"
+          aria-label="Main navigation"
+          data-scrapbook-aria-key="navLabel"
+        >
+          <a href="#about" class="active" data-scrapbook-key="tabAbout">About</a>
+          <a href="#experience" data-scrapbook-key="tabExperience">Experience</a>
+          <a href="#research" data-scrapbook-key="tabResearch">Research</a>
+          <a href="#news" data-scrapbook-key="tabNews">News</a>
+          <a href="#awards" data-scrapbook-key="tabAwards">Awards</a>
+        </nav>
+        <div class="header-actions">
+          <div
+            class="lang-switch"
+            role="group"
+            aria-label="Language"
+            data-scrapbook-aria-key="languageLabel"
+          >
+            <button
+              class="lang-btn active"
+              type="button"
+              data-lang-switch="en"
+              aria-pressed="true"
+            >
+              EN
+            </button>
+            <button
+              class="lang-btn"
+              type="button"
+              data-lang-switch="zh"
+              aria-pressed="false"
+            >
+              中文
+            </button>
+          </div>
+          <button
+            class="menu-toggle"
+            type="button"
+            aria-expanded="false"
+            aria-controls="top-nav"
+            data-scrapbook-key="menuToggle"
+          >
+            Menu
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section id="home-page" class="page-section active">
+        <div class="container academic-layout">
+          <aside
+            class="profile-sidebar"
+            aria-label="Profile"
+            data-scrapbook-aria-key="profileLabel"
+          >
+            <div class="profile-header">
+              <img
+                class="avatar"
+                src="assets/avatar.jpg"
+                alt="Alan’s avatar"
+                data-scrapbook-alt-key="avatarAlt"
+                onerror="this.style.display='none'"
+              />
+              <div class="profile-identity">
+                <h1 class="profile-name">Alan</h1>
+                <p class="sidebar-role" data-scrapbook-key="identity">
+                  <strong>SCAU</strong><span>Undergraduate</span>
+                </p>
+                <p
+                  class="sidebar-role sidebar-incoming"
+                  data-scrapbook-key="incoming"
+                >
+                  <strong>Fudan University</strong>
+                  <span>Incoming master's student · 2027</span>
+                </p>
+              </div>
+            </div>
+            <ul
+              class="profile-links"
+              aria-label="External links"
+              data-scrapbook-aria-key="externalLinksLabel"
+            >
+              <li class="profile-email">
+                <a href="mailto:xiaoguanbx@gmail.com" title="xiaoguanbx@gmail.com">
+                  <span class="profile-link-icon" aria-hidden="true">
+                    <svg
+                      viewBox="0 0 24 24"
+                      fill="none"
+                      stroke="currentColor"
+                      stroke-width="1.6"
+                    >
+                      <rect x="3" y="5" width="18" height="14" rx="2" />
+                      <path d="m3 6 9 7 9-7" />
+                    </svg>
+                  </span>
+                  <span data-scrapbook-key="emailLabel">Email</span>
+                </a>
+              </li>
+              <li class="github-link">
+                <a
+                  href="https://github.com/AlanYu04"
+                  target="_blank"
+                  rel="noreferrer"
+                >
+                  <span class="profile-link-icon" aria-hidden="true">
+                    <svg viewBox="0 0 24 24" fill="currentColor">
+                      <path
+                        d="M12 .75a11.25 11.25 0 0 0-3.56 21.92c.56.1.77-.24.77-.54v-2.1c-3.13.68-3.79-1.33-3.79-1.33-.51-1.3-1.25-1.65-1.25-1.65-1.02-.7.08-.69.08-.69 1.13.08 1.73 1.16 1.73 1.16 1 1.72 2.64 1.22 3.28.93.1-.73.39-1.22.71-1.5-2.5-.28-5.13-1.25-5.13-5.56 0-1.23.44-2.23 1.16-3.02-.12-.28-.5-1.43.11-2.98 0 0 .94-.3 3.09 1.16a10.77 10.77 0 0 1 5.62 0c2.15-1.46 3.09-1.16 3.09-1.16.61 1.55.23 2.7.11 2.98.72.79 1.16 1.79 1.16 3.02 0 4.32-2.63 5.28-5.14 5.56.4.35.76 1.04.76 2.1v3.08c0 .3.2.65.78.54A11.25 11.25 0 0 0 12 .75Z"
+                      />
+                    </svg>
+                  </span>
+                  GitHub
+                </a>
+              </li>
+            </ul>
+          </aside>
+
+          <div class="content academic-content">
+            <section id="about" class="section about">
+              <div class="about-heading">
+                <h2 class="section-title" data-scrapbook-key="aboutTitle">About me</h2>
+              </div>
+              <div class="about-shell">
+                <div
+                  class="about-art"
+                  aria-label="Illustrations"
+                  data-scrapbook-aria-key="illustrationsLabel"
+                >
+                  <figure class="icecream-card">
+                    <img
+                      src="assets/icecream-cat.png"
+                      alt="Illustration of a cat eating ice cream"
+                      data-scrapbook-alt-key="icecreamAlt"
+                    />
+                  </figure>
+                  <img
+                    class="sleepy-cat"
+                    src="assets/original-black-cat-mascot.png"
+                    alt="Original black cat illustration"
+                    data-scrapbook-alt-key="sleepyCatAlt"
+                  />
+                </div>
+                <div class="about-copy">
+                  <p data-scrapbook-key="aboutGreeting">Hi, I’m <strong>Alan</strong>. Glad you stopped by!</p>
+                  <p data-scrapbook-key="aboutPast">My first research project at <strong>South China Agricultural University</strong> took me to a lychee orchard. I used the photos I took there to build a visual question answering dataset. At <strong>City University of Hong Kong</strong>, I worked on automated bidding, physical reasoning and language models. I later studied tactile sensing for robots at the <strong>HCP Lab at Sun Yat-sen University</strong>.</p>
+                  <p data-scrapbook-key="aboutRole">I’m currently an <strong>embodied AI pre-training intern</strong> at a startup.</p>
+                  <p data-scrapbook-key="aboutInterests">I study Electronic Science and Technology at <strong>South China Agricultural University</strong>. I’ll start my master’s at <strong>Fudan University</strong> in fall 2027. I’m interested in <strong>robot learning and world models</strong>, especially how robots remember earlier steps and learn from context during long tasks.</p>
+                  <p class="about-aside" data-scrapbook-key="aboutAside"><del>I’ve mastered work–life balance.</del> Well, I do take a break every Friday at noon to watch <strong>The Legend of Hei</strong>.<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span></p>
+                </div>
+              </div>
+            </section>
+
+            <section id="experience" class="section">
+              <img
+                class="section-sticker project-sticker"
+                src="assets/sticker-tired.gif"
+                alt="Deer character working hard"
+                data-scrapbook-alt-key="projectStickerAlt"
+              />
+              <h2 class="section-title" data-scrapbook-key="experienceTitle">
+                Experience
+              </h2>
+              <ul class="project-list timeline">
+                <li class="project-item">
+                  <span class="timeline-time" data-scrapbook-key="exp1time"
+                    >Aug. 2026 – Present</span
+                  >
+                  <div class="project-head">
+                    <p class="entry-title" data-scrapbook-key="exp1title">A startup</p>
+                    <p class="entry-sub" data-scrapbook-key="exp1sub">Embodied AI Pre-training Intern</p>
+                  </div>
+                </li>
+                <li class="project-item">
+                  <span class="timeline-time" data-scrapbook-key="exp2time"
+                    >May 2026 – Aug. 2026</span
+                  >
+                  <div class="project-head">
+                    <p class="entry-title" data-scrapbook-key="exp2title">
+                      HCP Lab, Sun Yat-sen University
+                    </p>
+                    <p class="entry-sub" data-scrapbook-key="exp2sub">Research Intern · Tactile sensing</p>
+                  </div>
+                </li>
+                <li class="project-item">
+                  <span class="timeline-time" data-scrapbook-key="exp3time"
+                    >Nov. 2025 – May 2026</span
+                  >
+                  <div class="project-head">
+                    <p class="entry-title" data-scrapbook-key="exp3title">
+                      City University of Hong Kong
+                    </p>
+                    <p class="entry-sub" data-scrapbook-key="exp3sub">Research Assistant · Automated bidding, physical reasoning and language models</p>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <section id="research" class="section">
+              <h2 class="section-title" data-scrapbook-key="researchTitle">Research Projects</h2>
+
+              <article class="publication">
+                <img
+                  src="assets/tower-overview.jpg"
+                  class="publogo"
+                  alt="A two-arm robot working with a tower of blocks"
+                  data-scrapbook-alt-key="bimanualAlt"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title" data-scrapbook-key="bimanualTitle">Evaluating two-arm robots on multi-step tasks</p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🧱</span>
+                    <span data-scrapbook-key="benchmarkVenue"
+                      >Open-source benchmark</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <article class="publication">
+                <img
+                  src="images/physicsmind.png"
+                  class="publogo"
+                  alt="Simulated and real scenes used to test physical predictions"
+                  data-scrapbook-alt-key="physicsAlt"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title" data-scrapbook-key="physicsTitle">Testing physical reasoning in simulations and real scenes</p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎉</span>
+                    <span data-scrapbook-key="corlTagPoster"
+                      >Accepted at CoRL 2026 Workshop TAG · Poster</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <article class="publication">
+                <img
+                  src="images/sembid.png"
+                  class="publogo"
+                  alt="A bidding model that combines numerical features and text"
+                  data-scrapbook-alt-key="biddingAlt"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title" data-scrapbook-key="biddingTitle">How language representations affect automated bidding</p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎤</span>
+                    <span data-scrapbook-key="cikmOral"
+                      >Accepted at CIKM 2026 · Oral Presentation</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <article class="publication">
+                <img
+                  src="images/latent-reward.png"
+                  class="publogo"
+                  alt="Learning reward signals from a model’s internal states"
+                  data-scrapbook-alt-key="reasoningAlt"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title" data-scrapbook-key="reasoningTitle">Guiding language models with reward signals during inference</p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎉</span>
+                    <span data-scrapbook-key="emnlpAccepted"
+                      >Accepted at EMNLP 2026</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <article class="publication">
+                <img
+                  src="images/clinsedt.png"
+                  class="publogo"
+                  alt="Clinical text and patient data in a sequential decision model"
+                  data-scrapbook-alt-key="clinicalAlt"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title" data-scrapbook-key="clinicalTitle">Modeling sepsis treatment decisions with clinical notes</p>
+                  <div class="pub-venue pub-accepted">
+                    <span aria-hidden="true">🎤</span>
+                    <span data-scrapbook-key="cikmOral"
+                      >Accepted at CIKM 2026 · Oral Presentation</span
+                    >
+                  </div>
+                </div>
+              </article>
+
+              <article class="publication">
+                <img
+                  src="images/beyond-uniform-alignment.png"
+                  class="publogo"
+                  alt="A recommendation model combining text and interaction data"
+                  data-scrapbook-alt-key="recommendationAlt"
+                  onerror="this.style.display='none'"
+                />
+                <div class="pub-content">
+                  <p class="pub-title" data-scrapbook-key="recommendationTitle">Combining text and interaction history for personalized recommendations</p>
+                </div>
+              </article>
+            </section>
+
+            <section id="news" class="section news">
+              <div class="section-heading">
+                <h2 class="section-title" data-scrapbook-key="newsTitle">
+                  Latest News
+                </h2>
+              </div>
+              <ul class="news-list">
+                <li class="news-item">
+                  <time datetime="2026-11-02" class="news-date">2026.11.02</time>
+                  <div class="news-copy">
+                    <div class="news-accepted-line">
+                      <strong data-scrapbook-key="newsPoster"
+                        >🎉 Our physical reasoning project was accepted for a poster presentation at the CoRL 2026 TAG Workshop!</strong
+                      ><img
+                        class="news-celebrate"
+                        src="assets/celebrate-accepted.gif"
+                        alt="Celebration"
+                        data-scrapbook-alt-key="celebrationAlt"
+                      />
+                    </div>
+                  </div>
+                </li>
+                <li class="news-item">
+                  <time datetime="2026-10-30" class="news-date">2026.10.30</time>
+                  <p data-scrapbook-key="newsHeiUpdate">
+                    🐈‍⬛ <em>The Legend of Hei</em> is back with a new episode!
+                    Friday noon is now reserved for a short reset.
+                  </p>
+                </li>
+                <li class="news-item">
+                  <time datetime="2026-09-24" class="news-date">2026.09.24</time>
+                  <p data-scrapbook-key="newsFudan">
+                    🎓 Admitted to the College of Computer Science and Artificial
+                    Intelligence at Fudan University for a 2027 master's program!
+                  </p>
+                </li>
+                <li class="news-item">
+                  <time datetime="2026-08-21" class="news-date">2026.08.21</time>
+                  <div class="news-copy">
+                    <div class="news-accepted-line">
+                      <strong data-scrapbook-key="news1"
+                        >🎉 Our work on language model reasoning was accepted at EMNLP 2026!</strong
+                      >
+                    </div>
+                  </div>
+                </li>
+                <li class="news-item">
+                  <time datetime="2026-08-21" class="news-date">2026.08.21</time>
+                  <div class="news-copy">
+                    <div class="news-accepted-line">
+                      <strong data-scrapbook-key="news2"
+                        >🎤 Two papers selected for Oral Presentation at CIKM
+                        2026!</strong
+                      >
+                    </div>
+                  </div>
+                </li>
+                <li class="news-item">
+                  <time datetime="2026-08-07" class="news-date">2026.08.07</time>
+                  <div class="news-copy">
+                    <div class="news-accepted-line">
+                      <strong data-scrapbook-key="news3"
+                        >🎉 Two papers accepted at CIKM 2026!</strong
+                      >
+                    </div>
+                  </div>
+                </li>
+              </ul>
+            </section>
+
+            <section id="awards" class="section">
+              <img
+                class="section-sticker award-sticker"
+                src="assets/sticker-math.gif"
+                alt="Deer character thinking"
+                data-scrapbook-alt-key="awardStickerAlt"
+              />
+              <h2 class="section-title" data-scrapbook-key="awardsTitle">
+                Awards
+              </h2>
+              <ul class="award-list">
+                <li class="award-item" data-scrapbook-key="award1">
+                  National Scholarship (2025) · Top 1%
+                </li>
+                <li class="award-item" data-scrapbook-key="award2">
+                  National Undergraduate IC Innovation and Entrepreneurship
+                  Competition · National Second Prize
+                </li>
+                <li class="award-item" data-scrapbook-key="award3">
+                  China Undergraduate Mathematical Contest in Modeling ·
+                  Provincial Second Prize
+                </li>
+                <li class="award-item" data-scrapbook-key="award4">
+                  Outstanding Student Leader (2025)
+                </li>
+                <li class="award-item" data-scrapbook-key="award5">
+                  Advanced Individual in Academic Culture Development (2024,
+                  2025)
+                </li>
+              </ul>
+            </section>
+
+            <footer class="site-footer" data-scrapbook-key="footerNote">© 2026 Alan · Updated Dec. 29, 2026</footer>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script>
+      (function () {
+        var scrapbookCopy = {
+          zh: {
+            navLabel: '主导航',
+            menuToggle: '菜单',
+            identity: '<strong>华南农业大学</strong><span>本科</span>',
+            incoming: '<strong>复旦大学</strong><span>2027 级硕士（推免）</span>',
+            emailLabel: '邮箱',
+            tabAbout: '关于',
+            tabNews: '动态',
+            tabResearch: '研究',
+            tabExperience: '经历',
+            tabAwards: '荣誉',
+            aboutTitle: '关于我',
+            aboutGreeting: '你好呀，我是 <strong>Alan</strong>。欢迎来串门！',
+            aboutPast: '我在<strong>华南农业大学</strong>的第一个研究项目从荔枝园开始。我在园里拍照，再用照片制作多模态问答数据集。后来，我在<strong>香港城市大学</strong>做研究助理，参与自动出价、物理推理和大语言模型方面的研究。之后我在<strong>中山大学 HCP 实验室</strong>实习，研究机器人触觉感知。',
+            aboutRole: '我目前在一家初创公司实习，做<strong>具身模型预训练</strong>。',
+            aboutInterests: '我在<strong>华南农业大学</strong>电子工程学院读电子科学与技术，已推免至<strong>复旦大学计算与智能创新学院</strong>，将于 2027 年秋季入学。我对<strong>机器人学习和世界模型</strong>感兴趣，尤其关注机器人在长程操作中的记忆机制和上下文学习。',
+            aboutAside: '<del>我已经完全掌握了如何平衡科研与生活。</del> 至少周五中午 12 点，我会准时摸鱼追<strong>《罗小黑战记》</strong>。<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span>',
+            newsTitle: '最新动态',
+            newsPoster:
+              '🎉 我们的物理推理研究入选 CoRL 2026 TAG Workshop 海报展示！',
+            newsHeiUpdate:
+              '🐈‍⬛ 《罗小黑战记》复更！周五中午留给短暂的放松与充电。',
+            newsFudan: '🎓 已获复旦大学计算与智能创新学院 2027 级硕士录取！',
+            news1: '🎉 我们关于大语言模型推理的工作被 EMNLP 2026 接收了！',
+            news2: '🎤 两篇 CIKM 2026 论文入选 Oral Presentation！',
+            news3: '🎉 两篇论文被 CIKM 2026 接收！',
+            researchTitle: '研究项目',
+            bimanualTitle: '双臂机器人长程操作评测',
+            bimanualAlt: '双臂机器人操作积木塔',
+            physicsTitle: '仿真与真实场景中的物理推理评测',
+            physicsAlt: '用于测试物理预测能力的仿真和真实场景',
+            biddingTitle: '语言表征如何影响自动出价',
+            biddingAlt: '结合数值特征和文本的出价模型',
+            reasoningTitle: '用奖励信号引导大语言模型推理',
+            reasoningAlt: '从模型内部状态学习奖励信号',
+            clinicalTitle: '基于临床记录的脓毒症治疗决策建模',
+            clinicalAlt: '结合临床文本与患者数据的序列决策模型',
+            recommendationTitle: '融合文本与交互历史的个性化推荐',
+            recommendationAlt: '结合文本与交互数据的推荐模型',
+            cikmOral: '已被 CIKM 2026 接收 · Oral Presentation',
+            emnlpAccepted: '已被 EMNLP 2026 接收',
+            corlTagPoster: '已被 CoRL 2026 Workshop TAG 接收 · Poster',
+            benchmarkVenue: '开源评测基准',
+            experienceTitle: '科研与实习经历',
+            exp1time: '2026.08 – 至今',
+            exp1title: '一家初创公司',
+            exp1sub: '具身模型预训练实习生',
+            exp2time: '2026.05 – 2026.08',
+            exp2title: '中山大学 HCP 实验室',
+            exp2sub: '科研实习生 · 触觉感知',
+            exp3time: '2025.11 – 2026.05',
+            exp3title: '香港城市大学',
+            exp3sub: '研究助理 · 自动出价、物理推理与大语言模型',
+            awardsTitle: '奖励荣誉',
+            award1: '国家奖学金（2025）· Top 1%',
+            award2: '全国大学生集成电路创新创业大赛 · 全国二等奖',
+            award3: '全国大学生数学建模竞赛 · 省级二等奖',
+            award4: '优秀学生干部（2025）',
+            award5: '学风建设先进个人（2024、2025）',
+            footerNote: '© 2026 Alan · 最后更新于 2026 年 12 月 29 日',
+            headerStickerAlt: '看手机的鹿野表情',
+            avatarAlt: 'Alan 的头像',
+            icecreamAlt: '吃冰淇淋的猫咪插画',
+            sleepyCatAlt: '原创黑猫插画',
+            celebrationAlt: '庆祝',
+            projectStickerAlt: '努力科研表情',
+            awardStickerAlt: '鹿野思考动画',
+            externalLinksLabel: '外部链接',
+            illustrationsLabel: '插画装饰',
+            profileLabel: '个人信息',
+            languageLabel: '语言'
+          },
+          en: {
+            navLabel: 'Main navigation',
+            menuToggle: 'Menu',
+            identity: '<strong>SCAU</strong><span>Undergraduate</span>',
+            incoming: '<strong>Fudan University</strong><span>Incoming master\'s student · 2027</span>',
+            emailLabel: 'Email',
+            tabAbout: 'About',
+            tabNews: 'News',
+            tabResearch: 'Research',
+            tabExperience: 'Experience',
+            tabAwards: 'Awards',
+            aboutTitle: 'About me',
+            aboutGreeting: 'Hi, I’m <strong>Alan</strong>. Glad you stopped by!',
+            aboutPast: 'My first research project at <strong>South China Agricultural University</strong> took me to a lychee orchard. I used the photos I took there to build a visual question answering dataset. At <strong>City University of Hong Kong</strong>, I worked on automated bidding, physical reasoning and language models. I later studied tactile sensing for robots at the <strong>HCP Lab at Sun Yat-sen University</strong>.',
+            aboutRole: 'I’m currently an <strong>embodied AI pre-training intern</strong> at a startup.',
+            aboutInterests: 'I study Electronic Science and Technology at <strong>South China Agricultural University</strong>. I’ll start my master’s at <strong>Fudan University</strong> in fall 2027. I’m interested in <strong>robot learning and world models</strong>, especially how robots remember earlier steps and learn from context during long tasks.',
+            aboutAside: '<del>I’ve mastered work–life balance.</del> Well, I do take a break every Friday at noon to watch <strong>The Legend of Hei</strong>.<span class="leisure-stickers" aria-hidden="true"><img src="assets/sticker-wave.gif" alt="" /><img src="assets/sticker-flowers.gif" alt="" /></span>',
+            newsTitle: 'Latest News',
+            newsPoster:
+              '🎉 Our physical reasoning project was accepted for a poster presentation at the CoRL 2026 TAG Workshop!',
+            newsHeiUpdate:
+              '🐈‍⬛ <em>The Legend of Hei</em> is back with a new episode! Friday noon is now reserved for a short reset.',
+            newsFudan:
+              '🎓 Admitted to Fudan University\'s College of Computer Science and Artificial Intelligence for a 2027 master\'s program!',
+            news1: '🎉 Our work on language model reasoning was accepted at EMNLP 2026!',
+            news2: '🎤 Two papers selected for Oral Presentation at CIKM 2026!',
+            news3: '🎉 Two papers accepted at CIKM 2026!',
+            researchTitle: 'Research Projects',
+            bimanualTitle: 'Evaluating two-arm robots on multi-step tasks',
+            bimanualAlt: 'A two-arm robot working with a tower of blocks',
+            physicsTitle: 'Testing physical reasoning in simulations and real scenes',
+            physicsAlt: 'Simulated and real scenes used to test physical predictions',
+            biddingTitle: 'How language representations affect automated bidding',
+            biddingAlt: 'A bidding model that combines numerical features and text',
+            reasoningTitle: 'Guiding language models with reward signals during inference',
+            reasoningAlt: 'Learning reward signals from a model’s internal states',
+            clinicalTitle: 'Modeling sepsis treatment decisions with clinical notes',
+            clinicalAlt: 'Clinical text and patient data in a sequential decision model',
+            recommendationTitle: 'Combining text and interaction history for personalized recommendations',
+            recommendationAlt: 'A recommendation model combining text and interaction data',
+            cikmOral: 'Accepted at CIKM 2026 · Oral Presentation',
+            emnlpAccepted: 'Accepted at EMNLP 2026',
+            corlTagPoster: 'Accepted at CoRL 2026 Workshop TAG · Poster',
+            benchmarkVenue: 'Open-source benchmark',
+            experienceTitle: 'Experience',
+            exp1time: 'Aug. 2026 – Present',
+            exp1title: 'A startup',
+            exp1sub: 'Embodied AI Pre-training Intern',
+            exp2time: 'May 2026 – Aug. 2026',
+            exp2title: 'HCP Lab, Sun Yat-sen University',
+            exp2sub: 'Research Intern · Tactile sensing',
+            exp3time: 'Nov. 2025 – May 2026',
+            exp3title: 'City University of Hong Kong',
+            exp3sub: 'Research Assistant · Automated bidding, physical reasoning and language models',
+            awardsTitle: 'Awards',
+            award1: 'National Scholarship (2025) · Top 1%',
+            award2:
+              'National Undergraduate IC Innovation and Entrepreneurship Competition · National Second Prize',
+            award3:
+              'China Undergraduate Mathematical Contest in Modeling · Provincial Second Prize',
+            award4: 'Outstanding Student Leader (2025)',
+            award5:
+              'Advanced Individual in Academic Culture Development (2024, 2025)',
+            footerNote: '© 2026 Alan · Updated Dec. 29, 2026',
+            headerStickerAlt: 'Deer character looking at a phone',
+            avatarAlt: 'Alan’s avatar',
+            icecreamAlt: 'Illustration of a cat eating ice cream',
+            sleepyCatAlt: 'Original black cat illustration',
+            celebrationAlt: 'Celebration',
+            projectStickerAlt: 'Deer character working hard',
+            awardStickerAlt: 'Deer character thinking',
+            externalLinksLabel: 'External links',
+            illustrationsLabel: 'Illustrations',
+            profileLabel: 'Profile',
+            languageLabel: 'Language'
+          }
+        };
+
+        var STORAGE_KEY = 'alan-site-language';
+        var topNav = document.getElementById('top-nav');
+        var menuToggle = document.querySelector('.menu-toggle');
+        var navLinks = Array.prototype.slice.call(
+          document.querySelectorAll('.top-nav a')
+        );
+
+        function applyLanguage(lang) {
+          var resolved = lang === 'zh' ? 'zh' : 'en';
+          var pack = scrapbookCopy[resolved];
+          document.documentElement.lang = resolved === 'zh' ? 'zh-CN' : 'en';
+          document.title = resolved === 'zh' ? 'Alan | 机器人学习' : 'Alan | Robot Learning';
+
+          document
+            .querySelectorAll('[data-scrapbook-key]')
+            .forEach(function (el) {
+              var value = pack[el.dataset.scrapbookKey];
+              if (value !== undefined) el.innerHTML = value;
+            });
+          document
+            .querySelectorAll('[data-scrapbook-alt-key]')
+            .forEach(function (el) {
+              var value = pack[el.dataset.scrapbookAltKey];
+              if (value !== undefined) el.alt = value;
+            });
+          document
+            .querySelectorAll('[data-scrapbook-aria-key]')
+            .forEach(function (el) {
+              var value = pack[el.dataset.scrapbookAriaKey];
+              if (value !== undefined) el.setAttribute('aria-label', value);
+            });
+          document
+            .querySelectorAll('[data-lang-switch]')
+            .forEach(function (btn) {
+              var active = btn.dataset.langSwitch === resolved;
+              btn.classList.toggle('active', active);
+              btn.setAttribute('aria-pressed', String(active));
+            });
+        }
+
+        function getPreferredLanguage() {
+          try {
+            var stored = localStorage.getItem(STORAGE_KEY);
+            if (stored === 'zh' || stored === 'en') return stored;
+          } catch (error) {}
+          return 'en';
+        }
+
+        function closeMobileMenu() {
+          if (topNav) topNav.classList.remove('open');
+          if (menuToggle) menuToggle.setAttribute('aria-expanded', 'false');
+        }
+
+        if (menuToggle && topNav) {
+          menuToggle.addEventListener('click', function () {
+            var isOpen = topNav.classList.toggle('open');
+            menuToggle.setAttribute('aria-expanded', String(isOpen));
+          });
+        }
+
+        document.addEventListener('keydown', function (event) {
+          if (event.key === 'Escape') closeMobileMenu();
+        });
+
+        document.querySelectorAll('[data-lang-switch]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            var lang = btn.dataset.langSwitch;
+            try {
+              localStorage.setItem(STORAGE_KEY, lang);
+            } catch (error) {}
+            applyLanguage(lang);
+          });
+        });
+
+        function setActiveNav(id) {
+          navLinks.forEach(function (link) {
+            link.classList.toggle('active', link.getAttribute('href') === '#' + id);
+          });
+        }
+
+        navLinks.forEach(function (link) {
+          link.addEventListener('click', function () {
+            var href = link.getAttribute('href') || '';
+            if (href.charAt(0) === '#') setActiveNav(href.slice(1));
+            closeMobileMenu();
+          });
+        });
+
+        var sections = navLinks
+          .map(function (link) {
+            var href = link.getAttribute('href') || '';
+            return href.charAt(0) === '#'
+              ? document.getElementById(href.slice(1))
+              : null;
+          })
+          .filter(Boolean);
+
+        if ('IntersectionObserver' in window && sections.length) {
+          var spy = new IntersectionObserver(
+            function (entries) {
+              entries.forEach(function (entry) {
+                if (entry.isIntersecting) {
+                  setActiveNav(entry.target.id);
+                }
+              });
+            },
+            { rootMargin: '-22% 0px -65% 0px', threshold: 0 }
+          );
+          sections.forEach(function (sec) {
+            spy.observe(sec);
+          });
+        }
+
+        applyLanguage(getPreferredLanguage());
+      })();
+    </script>
+  </body>
+</html>
